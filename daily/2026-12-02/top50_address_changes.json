@@ -1,0 +1,32 @@
+[
+  {
+    "id": 52066,
+    "owner_address": "CtxHhwboVTtRf1kC4Zwfz8Zf8bNW78N2uuR3oZX5VFKb",
+    "token_address": "9raUVuzeWUk53co63M4WXLWPWE4Xc6Lpn7RS9dnkpump",
+    "token_account_address": null,
+    "v2ex_username": "Pump.fun AMM (V2EX-WSOL) Pool",
+    "avatar_url": null,
+    "hold_rank": 1,
+    "hold_amount": 49277753.98593,
+    "decimals": 6,
+    "hold_percentage": 4.927775398593,
+    "rank_delta": 1,
+    "amount_delta": -3255201.906615,
+    "changed_at": "2026-12-02 23:30:57"
+  },
+  {
+    "id": 52065,
+    "owner_address": "4JBz4tAKgAmxjDPHHi9HRLj14RsCQJyuCkCFKnpz7B9s",
+    "token_address": "9raUVuzeWUk53co63M4WXLWPWE4Xc6Lpn7RS9dnkpump",
+    "token_account_address": "753unsKMKDkWoN1BcQ5weAwsv2bzpFf2YYZtqQsaQshp",
+    "v2ex_username": "Livid",
+    "avatar_url": null,
+    "hold_rank": 13,
+    "hold_amount": 3782188.978417,
+    "decimals": 6,
+    "hold_percentage": 0.3782188978417,
+    "rank_delta": 0,
+    "amount_delta": 560.836509,
+    "changed_at": "2026-12-02 20:00:57"
+  }
+]
