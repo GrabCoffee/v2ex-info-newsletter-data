@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-04T00:01:49.948Z",
+  "report_date": "2026-12-03",
+  "snapshot_counts": {
+    "solanaAddresses": 23,
+    "removedAddresses": 60,
+    "addressDetails": 37
+  },
+  "exported_files": [
+    "top50_address_changes.json",
+    "hodl_snapshots.json"
+  ],
+  "omitted_full_snapshots": true,
+  "omit_reason": "Skipped full-day address snapshots in newsletter worker to avoid D1 memory-limit failures."
+}
