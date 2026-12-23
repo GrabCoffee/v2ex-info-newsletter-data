@@ -1,0 +1,32 @@
+[
+  {
+    "id": 53543,
+    "owner_address": "CtxHhwboVTtRf1kC4Zwfz8Zf8bNW78N2uuR3oZX5VFKb",
+    "token_address": "9raUVuzeWUk53co63M4WXLWPWE4Xc6Lpn7RS9dnkpump",
+    "token_account_address": "9kVzmDDLpqQy7Y1b24y9GviqUgawLbrP8bKUog1SsWnA",
+    "v2ex_username": "Pump.fun AMM (V2EX-WSOL) Pool",
+    "avatar_url": null,
+    "hold_rank": 2,
+    "hold_amount": 38581403.380976,
+    "decimals": 6,
+    "hold_percentage": 3.8581403380976003,
+    "rank_delta": 0,
+    "amount_delta": -479968.629159,
+    "changed_at": "2026-12-22 19:30:57"
+  },
+  {
+    "id": 53526,
+    "owner_address": "7gjZSpHhgxervpo8rNKnSQhbh1shuAtHJ7synfEuEfHv",
+    "token_address": "9raUVuzeWUk53co63M4WXLWPWE4Xc6Lpn7RS9dnkpump",
+    "token_account_address": "H7XPQMoCEzbHrgLCnASPUTbNDx6tJpkk2v6p3xwgm8iq",
+    "v2ex_username": null,
+    "avatar_url": null,
+    "hold_rank": 6,
+    "hold_amount": 9319067.554799,
+    "decimals": 6,
+    "hold_percentage": 0.9319067554799001,
+    "rank_delta": 0,
+    "amount_delta": 146659.747866,
+    "changed_at": "2026-12-22 16:00:57"
+  }
+]
