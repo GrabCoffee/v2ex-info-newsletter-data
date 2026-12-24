@@ -1,0 +1,17 @@
+[
+  {
+    "id": 53728,
+    "owner_address": "CtxHhwboVTtRf1kC4Zwfz8Zf8bNW78N2uuR3oZX5VFKb",
+    "token_address": "9raUVuzeWUk53co63M4WXLWPWE4Xc6Lpn7RS9dnkpump",
+    "token_account_address": null,
+    "v2ex_username": "Pump.fun AMM (V2EX-WSOL) Pool",
+    "avatar_url": null,
+    "hold_rank": 1,
+    "hold_amount": 38538699.586324,
+    "decimals": 6,
+    "hold_percentage": 3.8538699586323997,
+    "rank_delta": 0,
+    "amount_delta": -145837.790129,
+    "changed_at": "2026-12-23 23:30:57"
+  }
+]
